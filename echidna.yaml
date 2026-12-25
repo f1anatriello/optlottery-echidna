@@ -1,0 +1,3 @@
+testMode: assertion
+maxTimeDelay: 3
+maxBlockDelay: 3

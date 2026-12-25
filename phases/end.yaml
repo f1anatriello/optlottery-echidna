@@ -1,0 +1,19 @@
+testMode: assertion
+maxTimeDelay: 3
+maxBlockDelay: 3
+filterBlacklist: true
+filterFunctions:
+  - "OptLotteryTest.p01_commit_only_in_commit_phase(uint8,uint256)"
+  - "OptLotteryTest.p02_commit_only_once(uint8,uint256)"
+  - "OptLotteryTest.p03_reveal_only_in_reveal_phase(uint8,uint256)"
+  - "OptLotteryTest.p04_reveal_only_after_commit(uint8,uint256)"
+  - "OptLotteryTest.p05_reveal_only_once(uint8)"
+  - "OptLotteryTest.p06_complain_only_in_complaint_phase(address)"
+  - "OptLotteryTest.p07_honest_player_cannot_be_flagged(uint256)"
+  - "OptLotteryTest.p08_complain_only_against_revealers(address)"
+  - "OptLotteryTest.p09_resolve_only_in_resolve_phase(uint8)"
+  - "OptLotteryTest.p10_only_flagged_can_resolve(uint8)"
+  - "OptLotteryTest.i1_compCount_matches_complaints()"
+  - "OptLotteryTest.i2_start_lottery_is_clean()"
+  - "OptLotteryTest.i3_phases_are_ordered()"
+  - "OptLotteryTest.i4_no_duplicate_participants()"

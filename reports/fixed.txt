@@ -1,0 +1,84 @@
+[2026-12-14 17:01:16.02] Compiling `HarnessOptLottery.sol`... Done! (1.059876058s)
+Analyzing contract: HarnessOptLottery.sol:OptLotteryTest
+[2026-12-14 17:01:17.16] Running slither on `HarnessOptLottery.sol`... Done! (1.262050306s)
+[2026-12-14 17:01:18.49] [Worker 0] Starting FuzzerAgent 0
+[2026-12-14 17:01:18.49] [Worker 1] Starting FuzzerAgent 1
+[2026-12-14 17:01:18.49] [Worker 2] Starting FuzzerAgent 2
+[2026-12-14 17:01:18.49] [Worker 3] Starting FuzzerAgent 3
+[2026-12-14 17:01:18.69] [Worker 2] New coverage: 7095 instr, 2 contracts, 1 seqs in corpus (act_revealAll)
+[2026-12-14 17:01:18.69] [Worker 3] New coverage: 7176 instr, 2 contracts, 2 seqs in corpus (p13_lottery_must_always_close)
+[2026-12-14 17:01:18.69] [Worker 1] New coverage: 7176 instr, 2 contracts, 3 seqs in corpus (p13_lottery_must_always_close)
+[2026-12-14 17:01:18.70] [Worker 0] New coverage: 7337 instr, 2 contracts, 4 seqs in corpus (act_complain)
+[2026-12-14 17:01:18.75] [Worker 3] New coverage: 7350 instr, 2 contracts, 5 seqs in corpus (i1_compCount_matches_complaints)
+[2026-12-14 17:01:18.77] [Worker 1] New coverage: 7357 instr, 2 contracts, 6 seqs in corpus (p02_commit_only_once)
+[2026-12-14 17:01:18.77] [Worker 0] New coverage: 7357 instr, 2 contracts, 7 seqs in corpus (i3_phases_are_ordered)
+[2026-12-14 17:01:19.02] [Worker 0] New coverage: 7444 instr, 2 contracts, 8 seqs in corpus (p09_resolve_only_in_resolve_phase)
+[2026-12-14 17:01:19.04] [Worker 3] New coverage: 7447 instr, 2 contracts, 9 seqs in corpus (resolve)
+[2026-12-14 17:01:19.23] [Worker 0] New coverage: 7450 instr, 2 contracts, 10 seqs in corpus (p12_no_winner_with_pending_complaints)
+[2026-12-14 17:01:19.28] [Worker 3] New coverage: 7455 instr, 2 contracts, 11 seqs in corpus (p09_resolve_only_in_resolve_phase)
+[2026-12-14 17:01:19.32] [Worker 2] New coverage: 7600 instr, 2 contracts, 12 seqs in corpus (commit)
+[2026-12-14 17:01:19.52] [Worker 2] New coverage: 7702 instr, 2 contracts, 13 seqs in corpus (i1_compCount_matches_complaints)
+[2026-12-14 17:01:20.03] [Worker 1] New coverage: 7702 instr, 2 contracts, 14 seqs in corpus (act_commitAll)
+[2026-12-14 17:01:20.36] [Worker 2] New coverage: 7702 instr, 2 contracts, 15 seqs in corpus (act_revealAll)
+[2026-12-14 17:01:21.49] [status] tests: 0/30, fuzzing: 20100/50000, values: [], cov: 7702, corpus: 15, gas/s: 336230143
+[2026-12-14 17:01:21.64] [Worker 1] New coverage: 7705 instr, 2 contracts, 16 seqs in corpus (p04_reveal_only_after_commit)
+[2026-12-14 17:01:24.52] [status] tests: 0/30, fuzzing: 43200/50000, values: [], cov: 7705, corpus: 16, gas/s: 381248160
+[2026-12-14 17:01:25.35] [Worker 0] Test limit reached. Stopping.
+[2026-12-14 17:01:25.36] [Worker 2] Test limit reached. Stopping.
+[2026-12-14 17:01:25.44] [Worker 3] Test limit reached. Stopping.
+[2026-12-14 17:01:25.44] [Worker 1] Test limit reached. Stopping.
+[2026-12-14 17:01:25.44] [status] tests: 0/30, fuzzing: 50000/50000, values: [], cov: 7705, corpus: 16, gas/s: 328964469
+i1_compCount_matches_complaints(): passing
+complain(address): passing
+p13_lottery_must_always_close(): passing
+act_commitAll(uint256[3]): passing
+p02_commit_only_once(uint8,uint256): passing
+endLottery(): passing
+startLottery(): passing
+p10_only_flagged_can_resolve(uint8): passing
+p11_end_only_in_end_phase(): passing
+act_reveal(uint8): passing
+resolve(uint256): passing
+act_revealAll(): passing
+p07_honest_player_cannot_be_flagged(uint256): passing
+act_commit(uint8,uint256): passing
+i3_phases_are_ordered(): passing
+act_complain(uint256): passing
+i4_no_duplicate_participants(): passing
+act_revealWrong(uint8,uint256): passing
+p05_reveal_only_once(uint8): passing
+p04_reveal_only_after_commit(uint8,uint256): passing
+reveal(uint256): passing
+p03_reveal_only_in_reveal_phase(uint8,uint256): passing
+p12_no_winner_with_pending_complaints(): passing
+p08_complain_only_against_revealers(address): passing
+i2_start_lottery_is_clean(): passing
+p01_commit_only_in_commit_phase(uint8,uint256): passing
+p06_complain_only_in_complaint_phase(address): passing
+commit(bytes32): passing
+p09_resolve_only_in_resolve_phase(uint8): passing
+AssertionFailed(..): passing
+
+Unique instructions: 7705
+Unique codehashes: 2
+Corpus size: 16
+Seed: 7749232451392692923
+Total calls: 50000
+
+WARNING: assertion at file: HarnessOptLottery.sol starting at line: 51 was never reached
+WARNING: assertion at file: HarnessOptLottery.sol starting at line: 51 was never reached
+WARNING: assertion at file: HarnessOptLottery.sol starting at line: 51 was never reached
+WARNING: assertion at file: HarnessOptLottery.sol starting at line: 51 was never reached
+WARNING: assertion at file: HarnessOptLottery.sol starting at line: 51 was never reached
+WARNING: assertion at file: HarnessOptLottery.sol starting at line: 51 was never reached
+WARNING: assertion at file: HarnessOptLottery.sol starting at line: 51 was never reached
+WARNING: assertion at file: HarnessOptLottery.sol starting at line: 51 was never reached
+WARNING: assertion at file: HarnessOptLottery.sol starting at line: 51 was never reached
+WARNING: assertion at file: HarnessOptLottery.sol starting at line: 51 was never reached
+WARNING: assertion at file: HarnessOptLottery.sol starting at line: 51 was never reached
+WARNING: assertion at file: HarnessOptLottery.sol starting at line: 51 was never reached
+WARNING: assertion at file: HarnessOptLottery.sol starting at line: 51 was never reached
+WARNING: assertion at file: HarnessOptLottery.sol starting at line: 51 was never reached
+WARNING: assertion at file: HarnessOptLottery.sol starting at line: 51 was never reached
+WARNING: assertion at file: HarnessOptLottery.sol starting at line: 51 was never reached
+WARNING: assertion at file: HarnessOptLottery.sol starting at line: 51 was never reached
